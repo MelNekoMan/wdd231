@@ -753,3 +753,124 @@ footer {
   animation-duration: 4.1s;
   animation-delay: -2.8s;
 }
+
+.visitor-banner {
+  background-color: var(--accent-color);
+  color: var(--primary-color);
+  border: 1px solid var(--secondary-color);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 600;
+}
+
+.visitor-banner[hidden] {
+  display: none;
+}
+
+#close-visit-banner {
+  background: transparent;
+  border: none;
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.discover-gallery {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "card1"
+    "card2"
+    "card3"
+    "card4"
+    "card5"
+    "card6"
+    "card7"
+    "card8";
+}
+
+.area-card-1 { grid-area: card1; }
+.area-card-2 { grid-area: card2; }
+.area-card-3 { grid-area: card3; }
+.area-card-4 { grid-area: card4; }
+.area-card-5 { grid-area: card5; }
+.area-card-6 { grid-area: card6; }
+.area-card-7 { grid-area: card7; }
+.area-card-8 { grid-area: card8; }
+
+.discover-card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 1rem;
+  display: grid;
+  gap: 0.65rem;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "title"
+    "image"
+    "address"
+    "desc"
+    "btn";
+}
+
+.discover-card h2 {
+  grid-area: title;
+  font-size: 1.15rem;
+  color: var(--primary-color);
+  margin-top: 0;
+}
+
+.discover-card figure {
+  grid-area: image;
+  overflow: hidden;
+  border-radius: 6px;
+  max-width: 300px;
+}
+
+.discover-card img {
+  width: 300px;
+  max-width: 100%;
+  height: 200px;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+}
+
+.discover-card address {
+  grid-area: address;
+  font-style: normal;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted-text-color);
+}
+
+.discover-card p {
+  grid-area: desc;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.learn-more-btn {
+  grid-area: btn;
+  background-color: var(--primary-color);
+  color: var(--card-background);
+  border: none;
+  border-radius: 4px;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  justify-self: start;
+}
+
+.learn-more-btn:hover {
+  background-color: var(--secondary-color);
+}
