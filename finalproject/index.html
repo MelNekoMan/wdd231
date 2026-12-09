@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoPulse OBD-II Hub | Automotive Diagnostic & Sensor Reference</title>
+  <meta name="description" content="Search OBD-II Diagnostic Trouble Codes (DTCs), inspect engine sensor voltage specs, and save diagnostic notes to your local Workshop Bench.">
+  <meta name="author" content="Melvin David Alvarez Fernandez">
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="stylesheet" href="styles/styles-large.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto+Mono:wght@500&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <script src="scripts/getdates.js" defer></script>
+  <script src="scripts/navigation.js" defer></script>
+  <script type="module" src="scripts/main.js"></script>
+  <meta property="og:title" content="AutoPulse OBD-II Hub | Diagnostic & Sensor Reference">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://melnekoman.github.io/wdd231/finalproject/images/hero-telemetry.webp">
+  <meta property="og:image:alt" content="Illustrative image of an mechanic using OBD-II Scanner">
+  <meta property="og:url" content="https://melnekoman.github.io/wdd231/finalproject/index.html">
+  <meta property="og:description" content="Interactive OBD-II trouble code lookup and engine sensor multimeter testing guide for technicians and DIY mechanics.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="AutoPulse OBD-II Hub Home">
+        <img src="images/logo.svg" alt="" width="32" height="32">
+        <span>AutoPulse OBD-II Hub</span>
+      </a>
+
+      <button type="button" id="hamburger-menu" class="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="sensors.html">Sensors &amp; DTCs</a></li>
+          <li><a href="contact.html">Diagnostic Inquiry</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>OBD-II Diagnostic &amp; Sensor Hub</h1>
+        <p>Fast technical reference for Diagnostic Trouble Codes (DTCs), reference signal voltages, and multimeter testing procedures.</p>
+        <form id="quick-search-form" class="search-bar" role="search">
+          <label for="search-input" class="visually-hidden">Search DTC code or sensor name</label>
+          <input type="search" id="search-input" name="q" placeholder="Search DTC or Sensor (e.g. P0300, MAF)..." autocomplete="off">
+          <button type="submit" class="btn-primary">Search</button>
+        </form>
+      </div>
+
+      <div class="hero-visual">
+        <img src="images/hero-telemetry.webp" alt="Automotive technician performing OBD-II telemetry diagnostics in a repair workshop" width="1200" height="675" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="diagnostics-section" aria-labelledby="catalog-heading">
+      <div class="toolbar">
+        <div class="filter-group" role="group" aria-label="Filter diagnostics by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Systems</button>
+          <button type="button" class="filter-btn" data-filter="DTC">DTC Codes</button>
+          <button type="button" class="filter-btn" data-filter="Sensor">Engine Sensors</button>
+          <button type="button" class="filter-btn" data-filter="Critical">Critical Severity</button>
+        </div>
+
+        <button type="button" id="bench-filter-btn" class="btn-bench" aria-pressed="false">
+          Workshop Bench (Saved: <span id="saved-count">0</span>)
+        </button>
+      </div>
+
+      <h2 id="catalog-heading" class="section-title">Featured Diagnostic Reference</h2>
+      <p id="results-status" class="status-text" aria-live="polite">Loading diagnostic database...</p>
+      <div id="diagnostic-grid" class="cards-grid"></div>
+    </section>
+
+    <dialog id="spec-modal" class="spec-dialog" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <span id="modal-code" class="mono-badge">P0000</span>
+          <h3 id="modal-title">Component Specification</h3>
+        </div>
+        <button type="button" id="close-modal-btn" class="close-btn" aria-label="Close specification modal">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body">
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="modal-save-btn" class="btn-primary">Save to Workshop Bench</button>
+        <button type="button" id="modal-done-btn" class="btn-secondary">Close</button>
+      </div>
+    </dialog>
+  </main>
+
+<footer>
+    <div class="footer-info">
+      <h2>AutoPulse OBD-II Hub</h2>
+      <p>autopulse-obd2.org</p>
+      <p>+58 (412) 376-5678</p>
+    </div>
+    <div class="footer-social">
+      <a href="https://melnekoman.github.io/wdd231" target="_blank" rel="noopener" aria-label="GitHub"><img src="images/github.svg" alt=""></a>
+      <a href="https://x.com/melnekoman" target="_blank" rel="noopener" aria-label="X"><img src="images/xlogo.webp" alt=""></a>
+      <a href="https://www.linkedin.com/in/melnekoman" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/linkedin.webp" alt=""></a>
+    </div>
+    <div class="footer-meta">
+      <p>WDD 231 Web Frontend Development I</p>
+      <p>&copy;<span id="currentyear"></span> | Melvin D. Alvarez F. | Caracas, Venezuela</p>
+      <p id="lastModified"></p>
+      <p><a href="https://youtube.com" target="_blank" rel="noopener" class="video-link">Project Video Demonstration</a></p>
+    </div>
+  </footer>
+</body>
+</html>

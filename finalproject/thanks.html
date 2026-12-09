@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inquiry Received | AutoPulse OBD-II Hub</title>
+  <meta name="description" content="Confirmation summary for your submitted OBD-II technical diagnostic inquiry.">
+  <meta name="author" content="Melvin David Alvarez Fernandez">
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="stylesheet" href="styles/styles-large.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto+Mono:wght@500&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <script src="scripts/getdates.js" defer></script>
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/thanks.js" defer></script>
+  <meta property="og:title" content="Diagnostic Inquiry | AutoPulse OBD-II Hub">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://melnekoman.github.io/wdd231/finalproject/images/hero-telemetry.webp">
+  <meta property="og:image:alt" content="Illustrative image of an mechanic using OBD-II Scanner">
+  <meta property="og:url" content="https://melnekoman.github.io/wdd231/finalproject/thanks.html">
+  <meta property="og:description" content="Confirmation summary for your submitted OBD-II technical diagnostic inquiry.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="AutoPulse OBD-II Hub Home">
+        <img src="images/logo.svg" alt="" width="32" height="32">
+        <span>AutoPulse OBD-II Hub</span>
+      </a>
+
+      <button type="button" id="hamburger-menu" class="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sensors.html">Sensors &amp; DTCs</a></li>
+          <li><a href="contact.html">Diagnostic Inquiry</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="thanks-section" aria-labelledby="thanks-heading">
+      <div class="thanks-card">
+        <div class="status-badge" aria-hidden="true">
+          <svg class="checkmark-svg" viewBox="0 0 52 52" width="60" height="60">
+            <circle class="checkmark-circle" cx="26" cy="26" r="24" pathLength="1" />
+            <path class="checkmark-check" d="M14 27l7 7 17-17" pathLength="1" />
+          </svg>
+        </div>
+
+        <span class="mono-badge">TICKET LOGGED</span>
+        <h1 id="thanks-heading">Diagnostic Inquiry Received</h1>
+        <p>Thank you for submitting your telemetry report. Below is the summary of the information recorded from your request:</p>
+
+        <dl id="submission-summary" class="spec-list">
+        </dl>
+
+        <div class="thanks-actions">
+          <a href="sensors.html" class="btn-primary">Browse Sensors &amp; DTCs</a>
+          <a href="index.html" class="btn-secondary">Return Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-info">
+      <h2>AutoPulse OBD-II Hub</h2>
+      <p>autopulse-obd2.org</p>
+      <p>+58 (412) 376-5678</p>
+    </div>
+    <div class="footer-social">
+      <a href="https://melnekoman.github.io/wdd231" target="_blank" rel="noopener" aria-label="GitHub"><img src="images/github.svg" alt="" width="32" height="32" loading="lazy"></a>
+      <a href="https://x.com/melnekoman" target="_blank" rel="noopener" aria-label="X"><img src="images/xlogo.webp" alt="" width="32" height="32" loading="lazy"></a>
+      <a href="https://www.linkedin.com/in/melnekoman" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/linkedin.webp" alt="" width="32" height="32" loading="lazy"></a>
+    </div>
+    <div class="footer-meta">
+      <p>WDD 231 Web Frontend Development I</p>
+      <p>&copy;<span id="currentyear"></span> | Melvin D. Alvarez F. | Caracas, Venezuela</p>
+      <p id="lastModified"></p>
+      <p><a href="https://youtube.com" target="_blank" rel="noopener" class="video-link">Project Video Demonstration</a></p>
+    </div>
+  </footer>
+</body>
+</html>

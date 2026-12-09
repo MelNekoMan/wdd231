@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnostic Inquiry | AutoPulse OBD-II Hub</title>
+  <meta name="description" content="Submit vehicle symptoms, OBD-II trouble codes, and sensor voltage readings for technical diagnostic assistance">
+  <meta name="author" content="Melvin David Alvarez Fernandez">
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="stylesheet" href="styles/styles-large.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto+Mono:wght@500&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <script src="scripts/getdates.js" defer></script>
+  <script src="scripts/navigation.js" defer></script>
+  <script type="module" src="scripts/main.js"></script>
+  <meta property="og:title" content="Diagnostic Inquiry | AutoPulse OBD-II Hub">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://melnekoman.github.io/wdd231/finalproject/images/hero-telemetry.webp">
+  <meta property="og:image:alt" content="Illustrative image of an mechanic using OBD-II Scanner">
+  <meta property="og:url" content="https://melnekoman.github.io/wdd231/finalproject/contact.html">
+  <meta property="og:description" content="Request technical diagnostic guidance by submitting your vehicle model, DTC code, and observed symptoms.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="AutoPulse OBD-II Hub Home">
+        <img src="images/logo.svg" alt="" width="32" height="32">
+        <span>AutoPulse OBD-II Hub</span>
+      </a>
+
+      <button type="button" id="hamburger-menu" class="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sensors.html">Sensors &amp; DTCs</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Diagnostic Inquiry</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Technical Diagnostic Inquiry</h1>
+      <p>Need help interpreting live OBD-II scanner data or multimeter measurements? Submit your vehicle telemetry details below.</p>
+    </section>
+
+    <section class="form-section" aria-labelledby="inquiry-heading">
+      <div class="form-card">
+        <h2 id="inquiry-heading">Submit Vehicle &amp; DTC Report</h2>
+        <p class="form-note">Fields marked with <span aria-hidden="true">*</span> are required.</p>
+
+        <form method="get" action="thanks.html" class="inquiry-form">
+          <fieldset>
+            <legend>Technician / Owner Information</legend>
+
+            <label for="fullname">Full Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="fullname" name="fullname" required autocomplete="name" placeholder="e.g. Carlos Mendez">
+
+            <label for="email">Email Address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="technician@example.com">
+          </fieldset>
+
+          <fieldset>
+            <legend>Vehicle &amp; Diagnostic Details</legend>
+
+            <label for="vehicle">Vehicle Year, Make &amp; Model <span aria-hidden="true">*</span></label>
+            <input type="text" id="vehicle" name="vehicle" required placeholder="e.g. 2018 Chevrolet Aveo 1.6L">
+
+            <label for="dtc-code">Primary OBD-II DTC Code (Optional)</label>
+            <input type="text" id="dtc-code" name="dtc" pattern="[PpBbCcUu][0-9A-Fa-f]{4}" title="Enter a valid 5-character OBD-II code such as P0300, U0100, or C0035" placeholder="e.g. P0300">
+
+            <label for="subsystem">Affected Subsystem <span aria-hidden="true">*</span></label>
+            <select id="subsystem" name="subsystem" required>
+              <option value="" disabled selected>Select primary system...</option>
+              <option value="Ignition & Timing">Ignition &amp; Timing</option>
+              <option value="Fuel & Air Metering">Fuel &amp; Air Metering</option>
+              <option value="Emissions Control">Emissions Control (O2 / Catalyst)</option>
+              <option value="Cooling & Thermal">Cooling &amp; Thermal</option>
+              <option value="Electrical & Charging">Electrical &amp; Charging</option>
+            </select>
+          </fieldset>
+
+          <fieldset>
+            <legend>Diagnostic Priority Level</legend>
+            <div class="radio-group">
+              <label class="radio-option">
+                <input type="radio" name="priority" value="Standard Inspection" checked>
+                <span>Standard Inspection (Check Engine Light steady)</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="priority" value="Urgent / Drivability">
+                <span>Urgent / Drivability Issue (Rough idle, stalling, limp mode)</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="priority" value="Critical No-Start">
+                <span>Critical No-Start / Flashing MIL</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Observed Symptoms &amp; Multimeter Readings</legend>
+            <label for="notes">Symptom Description &amp; Measured Voltages <span aria-hidden="true">*</span></label>
+            <textarea id="notes" name="notes" rows="5" required placeholder="Describe when the fault occurs, freeze-frame RPM, fuel trims, or voltage readings measured at the sensor connector..."></textarea>
+          </fieldset>
+
+          <button type="submit" class="btn-primary btn-submit">Submit Diagnostic Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-info">
+      <h2>AutoPulse OBD-II Hub</h2>
+      <p>autopulse-obd2.org</p>
+      <p>+58 (412) 376-5678</p>
+    </div>
+    <div class="footer-social">
+      <a href="https://melnekoman.github.io/wdd231" target="_blank" rel="noopener" aria-label="GitHub"><img src="images/github.svg" alt="" width="32" height="32" loading="lazy"></a>
+      <a href="https://x.com/melnekoman" target="_blank" rel="noopener" aria-label="X"><img src="images/xlogo.webp" alt="" width="32" height="32" loading="lazy"></a>
+      <a href="https://www.linkedin.com/in/melnekoman" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/linkedin.webp" alt="" width="32" height="32" loading="lazy"></a>
+    </div>
+    <div class="footer-meta">
+      <p>WDD 231 Web Frontend Development I</p>
+      <p>&copy;<span id="currentyear"></span> | Melvin D. Alvarez F. | Caracas, Venezuela</p>
+      <p id="lastModified"></p>
+      <p><a href="https://youtube.com" target="_blank" rel="noopener" class="video-link">Project Video Demonstration</a></p>
+    </div>
+  </footer>
+</body>
+</html>
