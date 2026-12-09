@@ -52,9 +52,9 @@
         <h1>OBD-II Diagnostic &amp; Sensor Hub</h1>
         <p>Fast technical reference for Diagnostic Trouble Codes (DTCs), reference signal voltages, and multimeter testing procedures.</p>
         <form id="quick-search-form" class="search-bar" role="search">
-          <label for="search-input" class="visually-hidden">Search DTC code or sensor name</label>
+          <label for="search-input" class="sr-only">Search DTC code or sensor name</label>
           <input type="search" id="search-input" name="q" placeholder="Search DTC or Sensor (e.g. P0300, MAF)..." autocomplete="off">
-          <button type="submit" class="btn-primary">Search</button>
+          <button type="submit" class="ap-btn-primary">Search</button>
         </form>
       </div>
 
@@ -83,18 +83,18 @@
     </section>
 
     <dialog id="spec-modal" class="spec-dialog" aria-labelledby="modal-title">
-      <div class="modal-header">
+      <div class="dialog-header">
         <div>
           <span id="modal-code" class="mono-badge">P0000</span>
           <h3 id="modal-title">Component Specification</h3>
         </div>
         <button type="button" id="close-modal-btn" class="close-btn" aria-label="Close specification modal">&times;</button>
       </div>
-      <div id="modal-body" class="modal-body">
+      <div id="dialog-body" class="dialog-body">
       </div>
-      <div class="modal-footer">
-        <button type="button" id="modal-save-btn" class="btn-primary">Save to Workshop Bench</button>
-        <button type="button" id="modal-done-btn" class="btn-secondary">Close</button>
+      <div class="dialog-footer">
+        <button type="button" id="modal-save-btn" class="ap-btn-primary">Save to Workshop Bench</button>
+        <button type="button" id="modal-done-btn" class="ap-btn-secondary">Close</button>
       </div>
     </dialog>
   </main>

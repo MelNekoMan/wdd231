@@ -61,7 +61,7 @@ img {
   display: block;
 }
 
-.visually-hidden {
+.sr-only {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -226,7 +226,7 @@ img {
   background-color: var(--surface-white);
 }
 
-.btn-primary, .btn-secondary, .btn-bench, .filter-btn, .btn-specs, .btn-save {
+.ap-btn-primary, .ap-btn-secondary, .btn-bench, .filter-btn, .btn-specs, .btn-save {
   font-family: var(--font-body);
   font-size: 0.95rem;
   font-weight: 500;
@@ -241,22 +241,22 @@ img {
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-.btn-primary {
+.ap-btn-primary {
   background-color: var(--accent-blue);
   color: var(--text-light);
 }
 
-.btn-primary:hover, .btn-primary:focus-visible {
+.ap-btn-primary:hover, .ap-btn-primary:focus-visible {
   background-color: var(--accent-hover);
 }
 
-.btn-secondary {
+.ap-btn-secondary {
   background-color: var(--surface-white);
   color: var(--primary-slate);
   border-color: var(--border-subtle);
 }
 
-.btn-secondary:hover, .btn-secondary:focus-visible {
+.ap-btn-secondary:hover, .ap-btn-secondary:focus-visible {
   background-color: var(--bg-canvas);
   border-color: var(--secondary-steel);
 }
@@ -321,21 +321,6 @@ img {
   gap: 1.15rem;
 }
 
-.diag-card {
-  background-color: var(--surface-white);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 1.15rem;
-  box-shadow: var(--shadow-sm);
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-}
-
-#diagnostic-grid {
-  min-height: 85vh;
-}
-
 @keyframes cardEntrance {
   from {
     opacity: 0;
@@ -348,7 +333,19 @@ img {
 }
 
 .diag-card {
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
   animation: cardEntrance 0.45s ease-out both;
+}
+
+#diagnostic-grid {
+  min-height: 85vh;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -477,7 +474,7 @@ img {
   background-color: rgba(15, 23, 42, 0.65);
 }
 
-.modal-header {
+.dialog-header {
   background-color: var(--primary-slate);
   color: var(--text-light);
   padding: 1rem 1.25rem;
@@ -487,7 +484,7 @@ img {
   gap: 1rem;
 }
 
-.modal-header h3 {
+.dialog-header h3 {
   color: var(--text-light);
   margin-top: 0.45rem;
   font-size: 1.2rem;
@@ -505,7 +502,7 @@ img {
   cursor: pointer;
 }
 
-.modal-body {
+.dialog-body {
   padding: 1.25rem;
 }
 
@@ -527,7 +524,7 @@ img {
   font-size: 0.95rem;
 }
 
-.modal-footer {
+.dialog-footer {
   padding: 0.95rem 1.25rem;
   background-color: var(--bg-canvas);
   border-top: 1px solid var(--border-subtle);
