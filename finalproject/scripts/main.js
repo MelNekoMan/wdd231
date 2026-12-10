@@ -11,8 +11,8 @@ const gridContainer = document.querySelector("#diagnostic-grid");
 const statusText = document.querySelector("#results-status");
 const searchForm = document.querySelector("#quick-search-form");
 const searchInput = document.querySelector("#search-input");
-const filterButtons = document.querySelectorAll(".filter-btn");
-const benchFilterBtn = document.querySelector("#bench-filter-btn");
+const filterButtons = document.querySelectorAll(".ap-filter-btn");
+const benchFilterBtn = document.querySelector("#bench-ap-filter-btn");
 
 function applyFiltersAndRender() {
   const savedIds = getSavedIds();

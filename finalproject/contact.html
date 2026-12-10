@@ -14,7 +14,6 @@
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
   <script src="scripts/getdates.js" defer></script>
   <script src="scripts/navigation.js" defer></script>
-  <script type="module" src="scripts/main.js"></script>
   <meta property="og:title" content="Diagnostic Inquiry | AutoPulse OBD-II Hub">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://melnekoman.github.io/wdd231/finalproject/images/hero-telemetry.webp">
@@ -55,7 +54,7 @@
     <section class="form-section" aria-labelledby="inquiry-heading">
       <div class="form-card">
         <h2 id="inquiry-heading">Submit Vehicle &amp; DTC Report</h2>
-        <p class="form-note">Fields marked with <span aria-hidden="true">*</span> are required.</p>
+        <p class="note-form">Fields marked with <span aria-hidden="true">*</span> are required.</p>
 
         <form method="get" action="thanks.html" class="inquiry-form">
           <fieldset>
@@ -90,7 +89,7 @@
 
           <fieldset>
             <legend>Diagnostic Priority Level</legend>
-            <div class="radio-group">
+            <div class="ap-radio-group">
               <label class="radio-option">
                 <input type="radio" name="priority" value="Standard Inspection" checked>
                 <span>Standard Inspection (Check Engine Light steady)</span>
@@ -112,7 +111,7 @@
             <textarea id="notes" name="notes" rows="5" required placeholder="Describe when the fault occurs, freeze-frame RPM, fuel trims, or voltage readings measured at the sensor connector..."></textarea>
           </fieldset>
 
-          <button type="submit" class="ap-btn-primary btn-submit">Submit Diagnostic Inquiry</button>
+          <button type="submit" class="ap-primary-btn submit-btn">Submit Diagnostic Inquiry</button>
         </form>
       </div>
     </section>

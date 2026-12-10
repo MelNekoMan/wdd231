@@ -34,7 +34,7 @@
     flex: 1;
   }
 
-  .toolbar {
+  .ap-toolbar {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;

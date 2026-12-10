@@ -52,9 +52,9 @@
         <h1>OBD-II Diagnostic &amp; Sensor Hub</h1>
         <p>Fast technical reference for Diagnostic Trouble Codes (DTCs), reference signal voltages, and multimeter testing procedures.</p>
         <form id="quick-search-form" class="search-bar" role="search">
-          <label for="search-input" class="sr-only">Search DTC code or sensor name</label>
+          <label for="search-input" class="hidden-visual">Search DTC code or sensor name</label>
           <input type="search" id="search-input" name="q" placeholder="Search DTC or Sensor (e.g. P0300, MAF)..." autocomplete="off">
-          <button type="submit" class="ap-btn-primary">Search</button>
+          <button type="submit" class="ap-primary-btn">Search</button>
         </form>
       </div>
 
@@ -64,15 +64,15 @@
     </section>
 
     <section class="diagnostics-section" aria-labelledby="catalog-heading">
-      <div class="toolbar">
-        <div class="filter-group" role="group" aria-label="Filter diagnostics by category">
-          <button type="button" class="filter-btn active" data-filter="all">All Systems</button>
-          <button type="button" class="filter-btn" data-filter="DTC">DTC Codes</button>
-          <button type="button" class="filter-btn" data-filter="Sensor">Engine Sensors</button>
-          <button type="button" class="filter-btn" data-filter="Critical">Critical Severity</button>
+      <div class="ap-toolbar">
+        <div class="group-filter" role="group" aria-label="Filter diagnostics by category">
+          <button type="button" class="ap-filter-btn active" data-filter="all">All Systems</button>
+          <button type="button" class="ap-filter-btn" data-filter="DTC">DTC Codes</button>
+          <button type="button" class="ap-filter-btn" data-filter="Sensor">Engine Sensors</button>
+          <button type="button" class="ap-filter-btn" data-filter="Critical">Critical Severity</button>
         </div>
 
-        <button type="button" id="bench-filter-btn" class="btn-bench" aria-pressed="false">
+        <button type="button" id="bench-ap-filter-btn" class="bench-btn" aria-pressed="false">
           Workshop Bench (Saved: <span id="saved-count">0</span>)
         </button>
       </div>
@@ -88,13 +88,13 @@
           <span id="modal-code" class="mono-badge">P0000</span>
           <h3 id="modal-title">Component Specification</h3>
         </div>
-        <button type="button" id="close-modal-btn" class="close-btn" aria-label="Close specification modal">&times;</button>
+        <button type="button" id="close-modal-btn" class="ap-close-btn" aria-label="Close specification modal">&times;</button>
       </div>
       <div id="dialog-body" class="dialog-body">
       </div>
       <div class="dialog-footer">
-        <button type="button" id="modal-save-btn" class="ap-btn-primary">Save to Workshop Bench</button>
-        <button type="button" id="modal-done-btn" class="ap-btn-secondary">Close</button>
+        <button type="button" id="modal-save-btn" class="ap-primary-btn">Save to Workshop Bench</button>
+        <button type="button" id="modal-done-btn" class="ap-secondary-btn">Close</button>
       </div>
     </dialog>
   </main>

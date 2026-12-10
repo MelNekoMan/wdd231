@@ -61,7 +61,7 @@ img {
   display: block;
 }
 
-.sr-only {
+.hidden-visual {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -225,7 +225,7 @@ img {
   background-color: var(--surface-white);
 }
 
-.ap-btn-primary, .ap-btn-secondary, .btn-bench, .filter-btn, .btn-specs, .btn-save {
+.ap-primary-btn, .ap-secondary-btn, .bench-btn, .ap-filter-btn, .specs-btn, .save-btn {
   font-family: var(--font-body);
   font-size: 0.95rem;
   font-weight: 500;
@@ -240,40 +240,40 @@ img {
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
-.ap-btn-primary {
+.ap-primary-btn {
   background-color: var(--accent-blue);
   color: var(--text-light);
 }
 
-.ap-btn-primary:hover, .ap-btn-primary:focus-visible {
+.ap-primary-btn:hover, .ap-primary-btn:focus-visible {
   background-color: var(--accent-hover);
 }
 
-.ap-btn-secondary {
+.ap-secondary-btn {
   background-color: var(--surface-white);
   color: var(--primary-slate);
   border-color: var(--border-subtle);
 }
 
-.ap-btn-secondary:hover, .ap-btn-secondary:focus-visible {
+.ap-secondary-btn:hover, .ap-secondary-btn:focus-visible {
   background-color: var(--bg-canvas);
   border-color: var(--secondary-steel);
 }
 
-.toolbar {
+.ap-toolbar {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
   margin-bottom: 1.25rem;
 }
 
-.filter-group {
+.group-filter {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
 
-.filter-btn {
+.ap-filter-btn {
   background-color: var(--surface-white);
   color: var(--text-dark);
   border-color: var(--border-subtle);
@@ -281,24 +281,24 @@ img {
   font-size: 0.9rem;
 }
 
-.filter-btn:hover, .filter-btn:focus-visible {
+.ap-filter-btn:hover, .ap-filter-btn:focus-visible {
   border-color: var(--accent-blue);
 }
 
-.filter-btn.active {
+.ap-filter-btn.active {
   background-color: var(--primary-slate);
   color: var(--text-light);
   border-color: var(--secondary-steel);
 }
 
-.btn-bench {
+.bench-btn {
   background-color: var(--surface-white);
   color: var(--primary-slate);
   border-color: var(--accent-blue);
   font-weight: 700;
 }
 
-.btn-bench.active {
+.bench-btn.active {
   background-color: var(--accent-blue);
   color: var(--text-light);
 }
@@ -406,7 +406,7 @@ img {
   color: var(--severity-advisory-text);
 }
 
-.card-title {
+.ap-title-card {
   font-size: 1.1rem;
 }
 
@@ -423,7 +423,7 @@ img {
   gap: 0.6rem;
 }
 
-.btn-specs {
+.specs-btn {
   flex: 1;
   background-color: var(--accent-blue);
   color: var(--text-light);
@@ -431,11 +431,11 @@ img {
   font-size: 0.9rem;
 }
 
-.btn-specs:hover, .btn-specs:focus-visible {
+.specs-btn:hover, .specs-btn:focus-visible {
   background-color: var(--accent-hover);
 }
 
-.btn-save {
+.save-btn {
   background-color: var(--bg-canvas);
   color: var(--primary-slate);
   border-color: var(--border-subtle);
@@ -443,13 +443,13 @@ img {
   font-size: 0.9rem;
 }
 
-.btn-save.is-saved {
+.save-btn.is-saved {
   background-color: var(--primary-slate);
   color: var(--text-light);
   border-color: var(--secondary-steel);
 }
 
-.empty-state {
+.ap-empty-state {
   background-color: var(--surface-white);
   border: 1px dashed var(--border-subtle);
   border-radius: var(--radius-md);
@@ -489,7 +489,7 @@ img {
   font-size: 1.2rem;
 }
 
-.close-btn {
+.ap-close-btn {
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.35);
   color: var(--text-light);
@@ -543,7 +543,7 @@ img {
   margin: 0 auto;
 }
 
-.form-note {
+.note-form {
   color: var(--text-muted);
   font-size: 0.9rem;
   margin: 0.4rem 0 1.25rem;
@@ -588,7 +588,7 @@ img {
   color: var(--text-dark);
 }
 
-.radio-group {
+.ap-radio-group {
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
@@ -602,7 +602,7 @@ img {
   cursor: pointer;
 }
 
-.btn-submit {
+.submit-btn {
   width: 100%;
   padding: 0.85rem;
   font-size: 1rem;
@@ -627,7 +627,7 @@ img {
   gap: 0.75rem;
 }
 
-.status-badge {
+.badge-status {
   margin-bottom: 1rem;
 }
 

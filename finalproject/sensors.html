@@ -53,23 +53,23 @@
     </section>
 
     <section class="diagnostics-section" aria-labelledby="directory-heading">
-      <div class="toolbar">
-        <div class="filter-group" role="group" aria-label="Filter diagnostics by category">
-          <button type="button" class="filter-btn active" data-filter="all">All Records (16)</button>
-          <button type="button" class="filter-btn" data-filter="DTC">DTC Fault Codes</button>
-          <button type="button" class="filter-btn" data-filter="Sensor">Engine Sensors</button>
-          <button type="button" class="filter-btn" data-filter="Critical">Critical Priority</button>
+      <div class="ap-toolbar">
+        <div class="group-filter" role="group" aria-label="Filter diagnostics by category">
+          <button type="button" class="ap-filter-btn active" data-filter="all">All Records (16)</button>
+          <button type="button" class="ap-filter-btn" data-filter="DTC">DTC Fault Codes</button>
+          <button type="button" class="ap-filter-btn" data-filter="Sensor">Engine Sensors</button>
+          <button type="button" class="ap-filter-btn" data-filter="Critical">Critical Priority</button>
         </div>
 
-        <button type="button" id="bench-filter-btn" class="btn-bench" aria-pressed="false">
+        <button type="button" id="bench-ap-filter-btn" class="bench-btn" aria-pressed="false">
           Workshop Bench (Saved: <span id="saved-count">0</span>)
         </button>
       </div>
 
       <form id="quick-search-form" class="search-bar directory-search" role="search">
-        <label for="search-input" class="sr-only">Filter directory by code, sensor, or system</label>
+        <label for="search-input" class="hidden-visual">Filter directory by code, sensor, or system</label>
         <input type="search" id="search-input" name="q" placeholder="Filter by code, sensor, or subsystem (e.g. Ignition, P0171, O2S)..." autocomplete="off">
-        <button type="submit" class="ap-btn-primary">Filter</button>
+        <button type="submit" class="ap-primary-btn">Filter</button>
       </form>
 
       <h2 id="directory-heading" class="section-title">Complete Diagnostic Catalog</h2>
@@ -84,12 +84,12 @@
           <span id="modal-code" class="mono-badge">P0000</span>
           <h3 id="modal-title">Component Specification</h3>
         </div>
-        <button type="button" id="close-modal-btn" class="close-btn" aria-label="Close specification modal">&times;</button>
+        <button type="button" id="close-modal-btn" class="ap-close-btn" aria-label="Close specification modal">&times;</button>
       </div>
       <div id="dialog-body" class="dialog-body"></div>
       <div class="dialog-footer">
-        <button type="button" id="modal-save-btn" class="ap-btn-primary">Save to Workshop Bench</button>
-        <button type="button" id="modal-done-btn" class="ap-btn-secondary">Close</button>
+        <button type="button" id="modal-save-btn" class="ap-primary-btn">Save to Workshop Bench</button>
+        <button type="button" id="modal-done-btn" class="ap-secondary-btn">Close</button>
       </div>
     </dialog>
   </main>

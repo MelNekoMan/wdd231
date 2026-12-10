@@ -12,7 +12,7 @@ export function renderDiagnosticCards(items, container, onSaveChange = null) {
 
   if (items.length === 0) {
     container.innerHTML = `
-      <div class="empty-state">
+      <div class="ap-empty-state">
         <p>No matching diagnostic records found. Try adjusting your search or filter criteria.</p>
       </div>
     `;
@@ -31,15 +31,15 @@ export function renderDiagnosticCards(items, container, onSaveChange = null) {
             <span class="mono-badge">${item.code}</span>
             <span class="severity-tag ${severityClass}">${item.severity}</span>
           </div>
-          <h3 class="card-title">${item.name}</h3>
+          <h3 class="ap-title-card">${item.name}</h3>
           <p class="card-meta"><strong>System:</strong> ${item.system} &bull; <strong>Type:</strong> ${item.type}</p>
           <p class="card-voltage"><strong>Signal Range:</strong> <span class="mono-inline">${item.voltage_range}</span></p>
           <p class="card-summary">${item.summary}</p>
           <div class="card-actions">
-            <button type="button" class="btn-specs" data-action="view" data-id="${item.id}">
+            <button type="button" class="specs-btn" data-action="view" data-id="${item.id}">
               View Specs
             </button>
-            <button type="button" class="btn-save ${saved ? "is-saved" : ""}" data-action="save" data-id="${item.id}" aria-pressed="${saved}">
+            <button type="button" class="save-btn ${saved ? "is-saved" : ""}" data-action="save" data-id="${item.id}" aria-pressed="${saved}">
               ${saved ? "★ Saved" : "☆ Save"}
             </button>
           </div>
